@@ -1,0 +1,121 @@
+body
+{
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;
+    color: midnightblue;
+}
+
+header
+{
+    background-color: midnightblue;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo
+{
+    text-align: center;
+}
+
+.logo h1
+{
+    margin: 0;
+    font-size: 30px;
+}
+
+.logo p
+{
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+.links a
+{
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 16px;
+}
+
+main
+{
+    width: 85%;
+    margin: 25px auto;
+}
+
+.content-box
+{
+    background-color:aliceblue;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 8px;
+}
+
+.content-box h2
+{
+    color: midnightblue;
+    padding-bottom: 12px;
+}
+
+.content-box h3
+{
+    color: midnightblue;
+    margin-top: 25px;
+}
+
+.content-box p
+{
+    font-size: 16px;
+    line-height: 2;
+    color: black;
+    text-align: justify;
+}
+
+.content-box ul
+{
+    line-height: 2;
+    padding-right: 30px;
+    color: black;  
+}
+
+.content-box li
+{
+    margin-bottom: 8px;
+}
+
+pre
+{
+    background-color: aliceblue;
+    color: midnightblue;
+    padding: 15px;
+    direction: ltr;
+    text-align: left;
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    margin: 15px 0;
+}
+
+.img
+{
+    text-align: center;
+    margin: 20px 0;
+}
+
+.img img
+{
+    max-width: 600px;
+    border-radius: 8px;
+    border: 1px solid midnightblue;
+}
+
+footer
+{
+    background-color: midnightblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
