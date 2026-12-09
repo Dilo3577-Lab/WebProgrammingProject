@@ -3,7 +3,6 @@ body
     font-family: Arial, sans-serif;
     background-color: white;
     margin: 0;
-    color: midnightblue;
 }
 
 header
@@ -67,6 +66,11 @@ main
     margin-top: 25px;
 }
 
+.content-box h4
+{
+    font-size: 18px;
+}
+
 .content-box p
 {
     font-size: 16px;
@@ -107,9 +111,21 @@ pre
 
 .img img
 {
-    max-width: 600px;
+    width: 75%;
     border-radius: 8px;
     border: 1px solid midnightblue;
+}
+
+.end p
+{
+    font-size: 18px;
+    text-align: center;
+    margin: 10px 0 0;
+}
+
+#end
+{
+    margin: 60px 0 20px;
 }
 
 footer
