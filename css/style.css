@@ -109,9 +109,9 @@ pre
     margin: 20px 0;
 }
 
-.img img
+.img img , .img video
 {
-    width: 75%;
+    width: 80%;
     border-radius: 8px;
     border: 1px solid midnightblue;
 }
